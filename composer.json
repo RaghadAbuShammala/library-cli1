@@ -1,0 +1,12 @@
+{
+  "name": "raghad/library-cli",
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  }
+}
+

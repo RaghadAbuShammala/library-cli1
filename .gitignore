@@ -1,0 +1,8 @@
+/vendor/
+composer.phar
+composer-setup.php
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.vs/
